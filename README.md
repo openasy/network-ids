@@ -72,6 +72,8 @@ threshold file, and the command socket on.
 | `NETWORK_IDS_ALERT_RETENTION_DAYS` | `90` | Alerts older than this are deleted |
 | `NETWORK_IDS_FLOW_RETENTION_DAYS` | `30` | Flows, protocol logs and sensor counters older than this are deleted |
 | `OPENASY_PRODUCTS` | | The install's other OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `NETWORK_IDS_SECRETS_KEY_FILE` | `/run/secrets/openasy-kek` | 32-byte key-encryption key |
 | `NETWORK_IDS_DB` | `/data/network-ids.db` | SQLite file (WAL), on the `/data` volume |
 | `NETWORK_IDS_METRICS_PORT` | | Serve `/metrics` on this port only (ADR 0026) |

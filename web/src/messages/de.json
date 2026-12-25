@@ -9,6 +9,8 @@
     "members": "Mitglieder",
     "signIn": "Anmeldung",
     "apiTokens": "API-Token",
+    "auditLog": "Audit-Protokoll",
+    "backups": "Sicherungen",
     "account": "Konto",
     "loading": "Wird geladen",
     "reading": "Was die Sensoren gesehen haben, wird gelesen."
@@ -261,6 +263,14 @@
     "signin": {
       "title": "Anmeldung",
       "description": "Identitätsanbieter, mit denen sich Personen anmelden können, etwa OpenAsy Identity, Keycloak oder Microsoft Entra ID, und welche ihrer Gruppen welche Rolle geben."
+    },
+    "audit-log": {
+      "title": "Audit-Protokoll",
+      "description": "Wer was getan hat und was abgelehnt wurde."
+    },
+    "backups": {
+      "title": "Sicherungen",
+      "description": "Kopien der Datenbank dieses Produkts und wie man eine wiederherstellt."
     },
     "tokens": {
       "title": "API-Token",
